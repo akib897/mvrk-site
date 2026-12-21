@@ -719,8 +719,8 @@ class Component extends DCLogic {
 }
 </script>
 <!-- Chatbot: the chat panel sends messages to the MVRK chatbot (Cloudflare Worker in chatbot/). -->
-<!-- Chat button on/off: set MVRK_CHAT_ON to true to show the chat again (hidden while the Anthropic API credit is renewed). -->
-<script>window.MVRK_CHAT_ON = false;</script>
+<!-- Chat button on/off: set MVRK_CHAT_ON to false to hide the chat (for example if the Anthropic API key stops working). -->
+<script>window.MVRK_CHAT_ON = true;</script>
 <script>window.MVRK_CHAT_URL = 'https://mvrk-chat.wild-salad-7cd3.workers.dev';</script>
 </body>
 </html>
